@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "source": "Mastercard Travel Experiences / Priceless Reserved Fast Track",
+    "updated": "2026-07",
+    "note": "Снимок списка аэропортов Mastercard Airport Security Fast Track на середину 2026. Список конечный (~30–70 аэропортов, в основном Европа + Турция) и периодически расширяется. Актуальное наличие в терминале и бронь — всегда в приложении Mastercard Travel Experiences.",
+    "disclaimer": "Наличие fast track в справочнике = сильный сигнал, но перед вылетом подтверждай бронирование в приложении Mastercard Travel Experiences."
+  },
+  "airports": [
+    {"code": "IST", "city": "Стамбул", "country": "Турция", "flag": "🇹🇷", "aliases": ["istanbul", "стамбул"], "note": "Есть приоритет и на паспортном контроле (редкость)"},
+    {"code": "BCN", "city": "Барселона", "country": "Испания", "flag": "🇪🇸", "aliases": ["barcelona", "барселона"]},
+    {"code": "MAD", "city": "Мадрид", "country": "Испания", "flag": "🇪🇸", "aliases": ["madrid", "мадрид"]},
+    {"code": "ATH", "city": "Афины", "country": "Греция", "flag": "🇬🇷", "aliases": ["athens", "афины"]},
+    {"code": "FCO", "city": "Рим (Фьюмичино)", "country": "Италия", "flag": "🇮🇹", "aliases": ["rome", "roma", "рим", "fiumicino", "фьюмичино"]},
+    {"code": "VCE", "city": "Венеция (Марко Поло)", "country": "Италия", "flag": "🇮🇹", "aliases": ["venice", "venezia", "венеция", "marco polo"]},
+    {"code": "LIN", "city": "Милан (Линате)", "country": "Италия", "flag": "🇮🇹", "aliases": ["milan", "milano", "милан", "linate", "линате"]},
+    {"code": "BGY", "city": "Бергамо", "country": "Италия", "flag": "🇮🇹", "aliases": ["bergamo", "бергамо", "orio al serio"]},
+    {"code": "NAP", "city": "Неаполь", "country": "Италия", "flag": "🇮🇹", "aliases": ["naples", "napoli", "неаполь"]},
+    {"code": "OLB", "city": "Ольбия", "country": "Италия", "flag": "🇮🇹", "aliases": ["olbia", "ольбия"]},
+    {"code": "CTA", "city": "Катания", "country": "Италия", "flag": "🇮🇹", "aliases": ["catania", "катания"]},
+    {"code": "TRN", "city": "Турин", "country": "Италия", "flag": "🇮🇹", "aliases": ["turin", "torino", "турин"]},
+    {"code": "GOA", "city": "Генуя", "country": "Италия", "flag": "🇮🇹", "aliases": ["genoa", "genova", "генуя"]},
+    {"code": "LGW", "city": "Лондон (Гатвик)", "country": "Великобритания", "flag": "🇬🇧", "aliases": ["gatwick", "гатвик", "london gatwick"]},
+    {"code": "LTN", "city": "Лондон (Лутон)", "country": "Великобритания", "flag": "🇬🇧", "aliases": ["luton", "лутон", "london luton"]},
+    {"code": "GLA", "city": "Глазго", "country": "Великобритания", "flag": "🇬🇧", "aliases": ["glasgow", "глазго"]},
+    {"code": "EDI", "city": "Эдинбург", "country": "Великобритания", "flag": "🇬🇧", "aliases": ["edinburgh", "эдинбург"]},
+    {"code": "LPL", "city": "Ливерпуль", "country": "Великобритания", "flag": "🇬🇧", "aliases": ["liverpool", "ливерпуль"]},
+    {"code": "BRS", "city": "Бристоль", "country": "Великобритания", "flag": "🇬🇧", "aliases": ["bristol", "бристоль"]},
+    {"code": "ABZ", "city": "Абердин", "country": "Великобритания", "flag": "🇬🇧", "aliases": ["aberdeen", "абердин"]},
+    {"code": "SOU", "city": "Саутгемптон", "country": "Великобритания", "flag": "🇬🇧", "aliases": ["southampton", "саутгемптон"]},
+    {"code": "NCL", "city": "Ньюкасл", "country": "Великобритания", "flag": "🇬🇧", "aliases": ["newcastle", "ньюкасл"]},
+    {"code": "RIX", "city": "Рига", "country": "Латвия", "flag": "🇱🇻", "aliases": ["riga", "рига"]}
+  ]
+}

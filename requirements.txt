@@ -1,0 +1,4 @@
+aiogram>=3,<4
+httpx>=0.24
+python-dotenv>=1.0
+aiohttp_socks>=0.8  # нужен, только если задан TG_PROXY (напр. WARP SOCKS5)
