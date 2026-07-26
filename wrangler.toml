@@ -1,0 +1,7 @@
+# Конфиг Cloudflare Worker (serverless-деплой без сервера).
+# Деплой:  npx wrangler deploy
+# Секреты (НЕ в коде):  npx wrangler secret put BOT_TOKEN   / GROQ_API_KEY
+name = "fasttrack-bot"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+workers_dev = true
